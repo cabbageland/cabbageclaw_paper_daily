@@ -281,7 +281,7 @@ def build_items(digest: dict) -> list[dict]:
             )
         commentary = " ".join(
             f"{label}: {details[key]}"
-            for key, label in [("evidence", "Evidence"), ("catch", "Caveat"), ("read scope", "Read scope")]
+            for key, label in [("mechanism", "Mechanism"), ("evidence", "Evidence"), ("catch", "Caveat"), ("read scope", "Read scope")]
             if details.get(key)
         )
         body = note_overview or commentary
